@@ -49,7 +49,7 @@ static lean_object *lean_sdl_guid_bytes(SDL_GUID guid) {
 /* @[export]ed pure Lean maker: rebuild GamepadBinding from flattened scalars.
  * ABI: Lean's generated C uses uint32_t for Int32 params; the signed intN_t
  * here has identical width/registers and preserves the bits. */
-extern lean_object *lean_sdl_mk_gamepad_binding(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_gamepad_binding(
     uint32_t in_type, int32_t in_a, int32_t in_b, int32_t in_c,
     uint32_t out_type, uint32_t out_button_or_axis, int32_t out_min, int32_t out_max);
 

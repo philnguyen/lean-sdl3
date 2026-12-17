@@ -19,7 +19,7 @@
 
 /* Lean-owned maker (see Sdl/Filesystem.lean; reused here). Signature confirmed
  * against ffi/filesystem.c / .lake/build/ir/Sdl/Filesystem.c. */
-extern lean_object *lean_sdl_mk_path_info(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_path_info(
     uint32_t type, uint64_t size, int64_t create_ns, int64_t modify_ns, int64_t access_ns);
 
 /* Owned root: finalizer closes the storage (bool result ignored). */

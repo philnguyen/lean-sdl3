@@ -55,17 +55,17 @@ LEAN_EXPORT lean_obj_res lean_sdl_ttf_text_register_classes(lean_obj_arg w) {
 /* ---------- Lean-side makers ---------- */
 
 /* Sdl/Ttf/Text.lean */
-extern lean_object *lean_sdl_ttf_mk_substring(
+__attribute__((weak)) extern lean_object *lean_sdl_ttf_mk_substring(
     uint32_t flags, int32_t offset, int32_t length, int32_t line_index,
     int32_t cluster_index, int32_t rx, int32_t ry, int32_t rw, int32_t rh);
-extern lean_object *lean_sdl_ttf_mk_atlas_draw_sequence(
+__attribute__((weak)) extern lean_object *lean_sdl_ttf_mk_atlas_draw_sequence(
     lean_object *atlas_texture, lean_object *xy, lean_object *uv,
     lean_object *indices, uint32_t raw_type);
 /* Sdl/Ttf.lean */
-extern lean_object *lean_sdl_ttf_mk_int32_pair(int32_t a, int32_t b);
+__attribute__((weak)) extern lean_object *lean_sdl_ttf_mk_int32_pair(int32_t a, int32_t b);
 /* Sdl/Pixels.lean */
-extern lean_object *lean_sdl_mk_color(uint8_t r, uint8_t g, uint8_t b, uint8_t a);
-extern lean_object *lean_sdl_mk_fcolor(float r, float g, float b, float a);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_color(uint8_t r, uint8_t g, uint8_t b, uint8_t a);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_fcolor(float r, float g, float b, float a);
 
 /* Byte length of a Lean string, excluding the trailing NUL. */
 #define LEAN_STR_LEN(s) (lean_string_size(s) - 1)

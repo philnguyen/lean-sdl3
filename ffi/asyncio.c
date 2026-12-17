@@ -21,7 +21,7 @@
 
 /* Lean-owned maker (see Sdl/AsyncIO.lean). Scalars cross unboxed even mixed
  * with the object `buffer` param; confirmed against .lake/build/ir. */
-extern lean_object *lean_sdl_mk_asyncio_outcome(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_asyncio_outcome(
     uint32_t task_type, uint32_t result, lean_object *buffer,
     uint64_t offset, uint64_t bytes_requested, uint64_t bytes_transferred,
     uint64_t userdata);

@@ -68,7 +68,7 @@ lean_external_class *lean_sdl_audio_stream_class = NULL;
  * callback machinery at the bottom of this file): never destroys the stream;
  * the dispatching trampoline NULLs its ptr when the callback returns, so a
  * stored handle throws instead of dangling. */
-extern lean_external_class *lean_sdl_audio_stream_borrowed_class;
+__attribute__((weak)) extern lean_external_class *lean_sdl_audio_stream_borrowed_class;
 static void lean_sdl_audio_stream_borrowed_class_init(void);
 
 /* Drop a registered postmix closure for `devid` (defined with the postmix
@@ -97,7 +97,7 @@ LEAN_EXPORT lean_obj_res lean_sdl_audio_register_classes(lean_obj_arg w) {
 /* ---------- Lean makers / small builders ---------- */
 
 /* Sdl.mkAudioSpec: hand a flattened AudioSpec back to Lean. */
-extern lean_object *lean_sdl_mk_audio_spec(uint32_t format, int32_t channels, int32_t freq);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_audio_spec(uint32_t format, int32_t channels, int32_t freq);
 
 static lean_object *lean_sdl_audio_spec_obj(const SDL_AudioSpec *s) {
     return lean_sdl_mk_audio_spec((uint32_t)s->format, (int32_t)s->channels, (int32_t)s->freq);

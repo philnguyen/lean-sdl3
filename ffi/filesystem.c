@@ -3,7 +3,7 @@
 #include "callbacks.h"
 
 /* Lean-owned maker (see Sdl/Filesystem.lean). */
-extern lean_object *lean_sdl_mk_path_info(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_path_info(
     uint32_t type, uint64_t size, int64_t create_ns, int64_t modify_ns, int64_t access_ns);
 
 /* Sdl.getBasePath : IO String -- C: SDL_GetBasePath (SDL-owned static; copy). */

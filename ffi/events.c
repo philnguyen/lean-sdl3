@@ -23,84 +23,84 @@ _Static_assert(sizeof(SDL_Event) == 128, "SDL_Event ABI size");
 
 /* ---- Lean-owned event makers (Sdl/Events.lean). Keep in sync with the
  *      generated prototypes in .lake/build/ir/Sdl/Events.c. ---- */
-extern lean_object *lean_sdl_mk_event_common(uint32_t type, uint64_t ts);
-extern lean_object *lean_sdl_mk_event_display(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_common(uint32_t type, uint64_t ts);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_display(uint32_t type, uint64_t ts,
     uint32_t display_id, int32_t data1, int32_t data2);
-extern lean_object *lean_sdl_mk_event_window(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_window(uint32_t type, uint64_t ts,
     uint32_t window_id, int32_t data1, int32_t data2);
-extern lean_object *lean_sdl_mk_event_kdevice(uint32_t type, uint64_t ts, uint32_t which);
-extern lean_object *lean_sdl_mk_event_key(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_kdevice(uint32_t type, uint64_t ts, uint32_t which);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_key(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which, uint32_t scancode, uint32_t key,
     uint16_t mod, uint16_t raw, uint8_t down, uint8_t repeat);
-extern lean_object *lean_sdl_mk_event_text_editing(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_text_editing(uint32_t type, uint64_t ts,
     uint32_t window_id, lean_object *text, int32_t start, int32_t length);
-extern lean_object *lean_sdl_mk_event_text_editing_candidates(uint32_t type,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_text_editing_candidates(uint32_t type,
     uint64_t ts, uint32_t window_id, lean_object *candidates, int32_t selected,
     uint8_t horizontal);
-extern lean_object *lean_sdl_mk_event_text_input(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_text_input(uint32_t type, uint64_t ts,
     uint32_t window_id, lean_object *text);
-extern lean_object *lean_sdl_mk_event_mdevice(uint32_t type, uint64_t ts, uint32_t which);
-extern lean_object *lean_sdl_mk_event_mouse_motion(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_mdevice(uint32_t type, uint64_t ts, uint32_t which);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_mouse_motion(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which, uint32_t state, float x, float y,
     float xrel, float yrel);
-extern lean_object *lean_sdl_mk_event_mouse_button(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_mouse_button(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which, uint8_t button, uint8_t down,
     uint8_t clicks, float x, float y);
-extern lean_object *lean_sdl_mk_event_mouse_wheel(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_mouse_wheel(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which, float x, float y, uint32_t direction,
     float mouse_x, float mouse_y, int32_t integer_x, int32_t integer_y);
-extern lean_object *lean_sdl_mk_event_jdevice(uint32_t type, uint64_t ts, uint32_t which);
-extern lean_object *lean_sdl_mk_event_jaxis(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_jdevice(uint32_t type, uint64_t ts, uint32_t which);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_jaxis(uint32_t type, uint64_t ts,
     uint32_t which, uint8_t axis, int16_t value);
-extern lean_object *lean_sdl_mk_event_jball(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_jball(uint32_t type, uint64_t ts,
     uint32_t which, uint8_t ball, int16_t xrel, int16_t yrel);
-extern lean_object *lean_sdl_mk_event_jhat(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_jhat(uint32_t type, uint64_t ts,
     uint32_t which, uint8_t hat, uint8_t value);
-extern lean_object *lean_sdl_mk_event_jbutton(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_jbutton(uint32_t type, uint64_t ts,
     uint32_t which, uint8_t button, uint8_t down);
-extern lean_object *lean_sdl_mk_event_jbattery(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_jbattery(uint32_t type, uint64_t ts,
     uint32_t which, int32_t state, int32_t percent);
-extern lean_object *lean_sdl_mk_event_gdevice(uint32_t type, uint64_t ts, uint32_t which);
-extern lean_object *lean_sdl_mk_event_gaxis(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_gdevice(uint32_t type, uint64_t ts, uint32_t which);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_gaxis(uint32_t type, uint64_t ts,
     uint32_t which, uint8_t axis, int16_t value);
-extern lean_object *lean_sdl_mk_event_gbutton(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_gbutton(uint32_t type, uint64_t ts,
     uint32_t which, uint8_t button, uint8_t down);
-extern lean_object *lean_sdl_mk_event_gtouchpad(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_gtouchpad(uint32_t type, uint64_t ts,
     uint32_t which, int32_t touchpad, int32_t finger, float x, float y,
     float pressure);
-extern lean_object *lean_sdl_mk_event_gsensor(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_gsensor(uint32_t type, uint64_t ts,
     uint32_t which, int32_t sensor, float d0, float d1, float d2,
     uint64_t sensor_ts);
-extern lean_object *lean_sdl_mk_event_adevice(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_adevice(uint32_t type, uint64_t ts,
     uint32_t which, uint8_t recording);
-extern lean_object *lean_sdl_mk_event_cdevice(uint32_t type, uint64_t ts, uint32_t which);
-extern lean_object *lean_sdl_mk_event_sensor(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_cdevice(uint32_t type, uint64_t ts, uint32_t which);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_sensor(uint32_t type, uint64_t ts,
     uint32_t which, float d0, float d1, float d2, float d3, float d4, float d5,
     uint64_t sensor_ts);
-extern lean_object *lean_sdl_mk_event_tfinger(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_tfinger(uint32_t type, uint64_t ts,
     uint64_t touch_id, uint64_t finger_id, float x, float y, float dx, float dy,
     float pressure, uint32_t window_id);
-extern lean_object *lean_sdl_mk_event_pinch(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_pinch(uint32_t type, uint64_t ts,
     float scale, uint32_t window_id);
-extern lean_object *lean_sdl_mk_event_pproximity(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_pproximity(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which);
-extern lean_object *lean_sdl_mk_event_pmotion(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_pmotion(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which, uint32_t pen_state, float x, float y);
-extern lean_object *lean_sdl_mk_event_ptouch(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_ptouch(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which, uint32_t pen_state, float x, float y,
     uint8_t eraser, uint8_t down);
-extern lean_object *lean_sdl_mk_event_pbutton(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_pbutton(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which, uint32_t pen_state, float x, float y,
     uint8_t button, uint8_t down);
-extern lean_object *lean_sdl_mk_event_paxis(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_paxis(uint32_t type, uint64_t ts,
     uint32_t window_id, uint32_t which, uint32_t pen_state, float x, float y,
     uint32_t axis, float value);
-extern lean_object *lean_sdl_mk_event_render(uint32_t type, uint64_t ts, uint32_t window_id);
-extern lean_object *lean_sdl_mk_event_drop(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_render(uint32_t type, uint64_t ts, uint32_t window_id);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_drop(uint32_t type, uint64_t ts,
     uint32_t window_id, float x, float y, lean_object *source, lean_object *data);
-extern lean_object *lean_sdl_mk_event_clipboard(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_clipboard(uint32_t type, uint64_t ts,
     uint8_t owner, lean_object *mime_types);
-extern lean_object *lean_sdl_mk_event_user(uint32_t type, uint64_t ts,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_event_user(uint32_t type, uint64_t ts,
     uint32_t window_id, int32_t code);
 
 /* Build an `Array String` from an explicitly-counted (not NULL-terminated)

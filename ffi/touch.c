@@ -9,7 +9,7 @@
 #include "util.h"
 
 /* Lean-owned maker (see Sdl/Touch.lean). */
-extern lean_object *lean_sdl_mk_finger(uint64_t id, float x, float y, float pressure);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_finger(uint64_t id, float x, float y, float pressure);
 
 /* Sdl.getTouchDevicesRaw : IO (Array UInt64) -- C: SDL_GetTouchDevices (single
  * allocation; copy ids then SDL_free; NULL -> throw). */

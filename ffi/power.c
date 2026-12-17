@@ -2,7 +2,7 @@
 #include "util.h"
 
 /* Lean-owned maker (see Sdl/Power.lean). */
-extern lean_object *lean_sdl_mk_power_info(uint32_t state, int32_t seconds, int32_t percent);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_power_info(uint32_t state, int32_t seconds, int32_t percent);
 
 /* Sdl.getPowerInfo : IO PowerInfo -- C: SDL_GetPowerInfo.
  * SDL_POWERSTATE_ERROR (-1) is the failure sentinel: throw on it. Both out

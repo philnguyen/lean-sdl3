@@ -2,7 +2,7 @@
 #include "util.h"
 
 /* Lean-owned maker (see Sdl/Locale.lean). Consumes the owned string objects. */
-extern lean_object *lean_sdl_mk_locale(lean_object *language, lean_object *country);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_locale(lean_object *language, lean_object *country);
 
 /* Sdl.getPreferredLocales : IO (Array Locale) -- C: SDL_GetPreferredLocales.
  * NULL means failure (including no info available): throw. The result is a

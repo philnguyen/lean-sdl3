@@ -7,10 +7,10 @@
 #include "util.h"
 
 /* Lean-owned makers (see Sdl/Time.lean). */
-extern lean_object *lean_sdl_mk_date_time(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_date_time(
     int32_t year, int32_t month, int32_t day, int32_t hour, int32_t minute,
     int32_t second, int32_t nanosecond, int32_t day_of_week, int32_t utc_offset);
-extern lean_object *lean_sdl_mk_time_locale_prefs(uint32_t date_format, uint32_t time_format);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_time_locale_prefs(uint32_t date_format, uint32_t time_format);
 
 /* Sdl.getCurrentTimeRaw : IO Int64 -- C: SDL_GetCurrentTime */
 LEAN_EXPORT lean_obj_res lean_sdl_get_current_time(lean_obj_arg w) {

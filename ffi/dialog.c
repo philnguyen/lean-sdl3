@@ -13,7 +13,7 @@
 /* Lean-owned maker (Sdl/Dialog.lean): kind 0 = error, 1 = cancelled,
  * 2 = selected; filter_index < 0 encodes `none`. Keep in sync with the
  * generated prototype in .lake/build/ir/Sdl/Dialog.c. */
-extern lean_object *lean_sdl_mk_dialog_result(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_dialog_result(
     uint8_t kind, lean_object *err, lean_object *paths, int32_t filter_index);
 
 typedef struct {

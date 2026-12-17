@@ -23,9 +23,9 @@
 
 /* Lean-owned makers: mk_color/mk_rect build Sdl.Color/Sdl.Rect; mk_fcolor
  * builds Sdl.FColor (its maker lives in Sdl/Surface.lean per the plan). */
-extern lean_object *lean_sdl_mk_color(uint8_t r, uint8_t g, uint8_t b, uint8_t a);
-extern lean_object *lean_sdl_mk_fcolor(float r, float g, float b, float a);
-extern lean_object *lean_sdl_mk_rect(int32_t x, int32_t y, int32_t w, int32_t h);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_color(uint8_t r, uint8_t g, uint8_t b, uint8_t a);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_fcolor(float r, float g, float b, float a);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_rect(int32_t x, int32_t y, int32_t w, int32_t h);
 
 /* Owned: destroy on finalize. */
 SDL_DEFINE_CLASS(lean_sdl_surface, SDL_DestroySurface((SDL_Surface *)self))

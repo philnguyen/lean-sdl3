@@ -35,13 +35,13 @@
 _Static_assert(sizeof(SDL_Rect) == 16, "SDL_Rect packs to 16 bytes");
 
 /* Lean-owned makers (see Sdl/Video.lean and Sdl/Surface.lean for mk_rect). */
-extern lean_object *lean_sdl_mk_rect(int32_t x, int32_t y, int32_t w, int32_t h);
-extern lean_object *lean_sdl_mk_display_mode(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_rect(int32_t x, int32_t y, int32_t w, int32_t h);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_display_mode(
     uint32_t display_id, uint32_t format, int32_t w, int32_t h,
     float pixel_density, float refresh_rate, int32_t num, int32_t den);
-extern lean_object *lean_sdl_mk_int32_pair(int32_t a, int32_t b);
-extern lean_object *lean_sdl_mk_float32_pair(float a, float b);
-extern lean_object *lean_sdl_mk_int32_quad(int32_t a, int32_t b, int32_t c, int32_t d);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_int32_pair(int32_t a, int32_t b);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_float32_pair(float a, float b);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_int32_quad(int32_t a, int32_t b, int32_t c, int32_t d);
 
 /* Owned window: destroy on finalize (finalizer-only, no manual destroy). */
 SDL_DEFINE_CLASS(lean_sdl_window, SDL_DestroyWindow((SDL_Window *)self))

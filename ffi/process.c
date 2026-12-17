@@ -17,7 +17,7 @@
 #include "classes.h"
 
 /* Lean-owned maker (Sdl/Process.lean): pairs stdout bytes with the exit code. */
-extern lean_object *lean_sdl_mk_process_read(lean_object *data, int32_t exitcode);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_process_read(lean_object *data, int32_t exitcode);
 
 /* Owned root: finalizer destroys the SDL process object. */
 SDL_DEFINE_CLASS(lean_sdl_process, SDL_DestroyProcess((SDL_Process *)self))

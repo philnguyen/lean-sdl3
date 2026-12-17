@@ -23,7 +23,7 @@
 #include "callbacks.h"
 
 /* Lean-owned maker (see Sdl/Mouse.lean). */
-extern lean_object *lean_sdl_mk_mouse_state(uint32_t state, float x, float y);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_mouse_state(uint32_t state, float x, float y);
 
 /* Owned cursor: destroy on finalize (finalizer-only, no manual destroy). */
 SDL_DEFINE_CLASS(lean_sdl_cursor, SDL_DestroyCursor((SDL_Cursor *)self))

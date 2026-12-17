@@ -43,17 +43,17 @@ _Static_assert(sizeof(SDL_Vertex) == 32, "SDL_Vertex packs to 32 bytes");
 _Static_assert(sizeof(int) == 4, "geometry indices pack to 4 bytes");
 
 /* Lean-owned makers (see Sdl/Render.lean). */
-extern lean_object *lean_sdl_render_mk_int32_pair(int32_t a, int32_t b);
-extern lean_object *lean_sdl_render_mk_uint32_pair(uint32_t a, uint32_t b);
-extern lean_object *lean_sdl_render_mk_float32_pair(float a, float b);
-extern lean_object *lean_sdl_render_mk_uint8_triple(uint8_t a, uint8_t b, uint8_t c);
-extern lean_object *lean_sdl_render_mk_uint8_quad(
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_int32_pair(int32_t a, int32_t b);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_uint32_pair(uint32_t a, uint32_t b);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_float32_pair(float a, float b);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_uint8_triple(uint8_t a, uint8_t b, uint8_t c);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_uint8_quad(
     uint8_t a, uint8_t b, uint8_t c, uint8_t d);
-extern lean_object *lean_sdl_render_mk_float32_triple(float a, float b, float c);
-extern lean_object *lean_sdl_render_mk_float32_quad(float a, float b, float c, float d);
-extern lean_object *lean_sdl_render_mk_rect(int32_t x, int32_t y, int32_t w, int32_t h);
-extern lean_object *lean_sdl_render_mk_frect(float x, float y, float w, float h);
-extern lean_object *lean_sdl_render_mk_logical(int32_t w, int32_t h, uint32_t mode);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_float32_triple(float a, float b, float c);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_float32_quad(float a, float b, float c, float d);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_rect(int32_t x, int32_t y, int32_t w, int32_t h);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_frect(float x, float y, float w, float h);
+__attribute__((weak)) extern lean_object *lean_sdl_render_mk_logical(int32_t w, int32_t h, uint32_t mode);
 
 /* Owned renderer: destroy on finalize (finalizer-only, no manual destroy). */
 SDL_DEFINE_CLASS(lean_sdl_renderer, SDL_DestroyRenderer((SDL_Renderer *)self))

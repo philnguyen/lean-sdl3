@@ -16,9 +16,9 @@
 _Static_assert(sizeof(bool) == 1, "bool size (keyboard state snapshot)");
 
 /* Lean-owned makers (see Sdl/Keyboard.lean). */
-extern lean_object *lean_sdl_mk_keyboard_state(lean_object *states);
-extern lean_object *lean_sdl_mk_scancode_keymod(uint32_t sc, uint16_t mod);
-extern lean_object *lean_sdl_mk_rect_cursor(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_keyboard_state(lean_object *states);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_scancode_keymod(uint32_t sc, uint16_t mod);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_rect_cursor(
     int32_t x, int32_t y, int32_t w, int32_t h, int32_t cursor);
 
 /* Extract a required `@& Properties`: throw if the handle was destroyed. The

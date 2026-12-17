@@ -29,12 +29,12 @@ LEAN_EXPORT lean_obj_res lean_sdl_ttf_register_classes(lean_obj_arg w) {
 }
 
 /* Lean-side makers (Sdl/Ttf.lean). */
-extern lean_object *lean_sdl_ttf_mk_glyph_metrics(
+__attribute__((weak)) extern lean_object *lean_sdl_ttf_mk_glyph_metrics(
     int32_t minx, int32_t maxx, int32_t miny, int32_t maxy, int32_t advance);
-extern lean_object *lean_sdl_ttf_mk_int32_triple(int32_t a, int32_t b, int32_t c);
-extern lean_object *lean_sdl_ttf_mk_int32_pair(int32_t a, int32_t b);
-extern lean_object *lean_sdl_ttf_mk_measure(int32_t width, size_t length);
-extern lean_object *lean_sdl_ttf_mk_glyph_image(lean_object *surf, uint32_t raw_type);
+__attribute__((weak)) extern lean_object *lean_sdl_ttf_mk_int32_triple(int32_t a, int32_t b, int32_t c);
+__attribute__((weak)) extern lean_object *lean_sdl_ttf_mk_int32_pair(int32_t a, int32_t b);
+__attribute__((weak)) extern lean_object *lean_sdl_ttf_mk_measure(int32_t width, size_t length);
+__attribute__((weak)) extern lean_object *lean_sdl_ttf_mk_glyph_image(lean_object *surf, uint32_t raw_type);
 
 /* Byte length of a Lean string, excluding the trailing NUL. */
 #define LEAN_STR_LEN(s) (lean_string_size(s) - 1)

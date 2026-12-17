@@ -28,7 +28,7 @@
 #include "classes.h"
 
 /* Lean-owned maker (see Sdl/Gpu.lean): wraps a swapchain texture + size. */
-extern lean_object *lean_sdl_mk_gpu_swapchain_texture(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_gpu_swapchain_texture(
     lean_object *texture, uint32_t width, uint32_t height);
 
 /* Device pointer of an owned child (owner is always the device external). */

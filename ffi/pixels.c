@@ -37,14 +37,14 @@ LEAN_EXPORT lean_obj_res lean_sdl_pixels_register_classes(lean_obj_arg w) {
 }
 
 /* Lean-owned makers (see Sdl/Pixels.lean). */
-extern lean_object *lean_sdl_mk_pixel_format_details(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_pixel_format_details(
     uint32_t format, uint8_t bits_per_pixel, uint8_t bytes_per_pixel,
     uint32_t rmask, uint32_t gmask, uint32_t bmask, uint32_t amask,
     uint8_t rbits, uint8_t gbits, uint8_t bbits, uint8_t abits,
     uint8_t rshift, uint8_t gshift, uint8_t bshift, uint8_t ashift);
-extern lean_object *lean_sdl_mk_pixel_format_masks(
+__attribute__((weak)) extern lean_object *lean_sdl_mk_pixel_format_masks(
     int32_t bpp, uint32_t rmask, uint32_t gmask, uint32_t bmask, uint32_t amask);
-extern lean_object *lean_sdl_mk_color(uint8_t r, uint8_t g, uint8_t b, uint8_t a);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_color(uint8_t r, uint8_t g, uint8_t b, uint8_t a);
 
 /* Extract a borrowed `@& Option Palette` argument: `none` yields NULL (SDL
  * accepts a NULL palette); `some p` yields the SDL_Palette* or flags

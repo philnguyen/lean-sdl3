@@ -24,9 +24,9 @@
 #include "classes.h"
 
 /* Lean-owned makers (the Lean compiler owns constructor layout). */
-extern lean_object *lean_sdl_mk_camera_spec(uint32_t format, uint32_t colorspace,
+__attribute__((weak)) extern lean_object *lean_sdl_mk_camera_spec(uint32_t format, uint32_t colorspace,
     int32_t width, int32_t height, int32_t num, int32_t den);
-extern lean_object *lean_sdl_mk_surface_timestamp(lean_object *s, uint64_t ts);
+__attribute__((weak)) extern lean_object *lean_sdl_mk_surface_timestamp(lean_object *s, uint64_t ts);
 
 /* Owned root: finalizer closes the camera. */
 SDL_DEFINE_CLASS(lean_sdl_camera, SDL_CloseCamera((SDL_Camera *)self))
